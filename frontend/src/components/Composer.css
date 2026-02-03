@@ -1,0 +1,72 @@
+.composer {
+  display: flex;
+  flex-direction: column;
+  gap: 14px;
+  padding: 16px 18px !important;
+}
+
+.composer-input {
+  display: flex;
+  gap: 12px;
+  align-items: center;
+}
+
+.composer-input input {
+  border: none;
+  outline: none;
+  width: 100%;
+  background: #f8f7fb;
+  border-radius: 12px;
+  padding: 10px 12px;
+  font-size: 14px;
+  color: #333;
+}
+
+.composer-input input::placeholder {
+  color: #c0c0c8;
+}
+
+.composer-actions {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 12px;
+}
+
+.composer-buttons {
+  display: flex;
+  gap: 10px;
+  flex-wrap: wrap;
+}
+
+.chip {
+  border: none;
+  background: #f6eef4;
+  color: #7a4a6a;
+  padding: 6px 12px;
+  border-radius: 10px;
+  font-size: 12px;
+  cursor: pointer;
+  font-weight: 500;
+  transition: all 0.2s ease;
+}
+
+.chip:hover {
+  background: #ede0f3;
+}
+
+.primary {
+  border: none;
+  background: #ff5ba7;
+  color: white;
+  padding: 8px 20px;
+  border-radius: 10px;
+  font-weight: 600;
+  cursor: pointer;
+  font-size: 14px;
+  transition: background 0.2s ease;
+}
+
+.primary:hover {
+  background: #ff3d8f;
+}
